@@ -23,8 +23,12 @@
   <meta name="twitter:image" content="https://sw-immoservice.de/og-image.jpg">
   <meta name="google-site-verification" content="oZaW7muaBBs2F4WxS3mCxWAkmD5J3AH8mg7NMmJcHrg" />
 
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/schriften.css">
+
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700;900&family=Barlow:wght@300;400;500&display=swap');
     :root {
       --ink:#0d1117; --steel:#1c2533; --plate:#232e3d; --deep:#161d28;
       --gold:#c9a227; --amber:#e8b84b; --chalk:#f0ece4; --mist:#a8b8cc; --white:#ffffff;
@@ -35,7 +39,7 @@
 
     nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;height:85px;padding:0 2.5rem;background:rgba(13,17,23,.97);backdrop-filter:blur(10px);border-bottom:2px solid rgba(201,162,39,.35)}
     .nav-logo{display:flex;align-items:center;height:85px}
-    .nav-logo img{height:85px;width:auto;object-fit:contain;display:block}
+    .nav-logo img{height:73px;width:auto;object-fit:contain;display:block}
     .nav-links{display:flex;align-items:center;gap:1.8rem;list-style:none}
     .nav-links a{color:var(--mist);text-decoration:none;font-size:.84rem;letter-spacing:.06em;text-transform:uppercase;transition:color .2s}
     .nav-links a:hover{color:var(--gold)}
@@ -74,6 +78,13 @@
     .tu-tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.9rem}
     .tag{font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(201,162,39,.3);padding:.12rem .45rem;border-radius:2px}
     @media(max-width:600px){.tu-card{grid-template-columns:1fr;gap:1rem}}
+
+    /* Eigene Symbole */
+    .tu-icon svg{display:block;width:70px;height:70px}
+    .sy-l{fill:none;stroke:var(--chalk);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+    .sy-a{fill:var(--gold)}
+    .sy-klein{width:1.15em;height:1.15em;vertical-align:-.22em;margin-right:.35em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+    @media(max-width:768px){.tu-icon svg{width:50px;height:50px}}
 
     .kontakt{padding:3.5rem 2.5rem;background:var(--deep);border-top:1px solid rgba(255,255,255,.05)}
     .kontakt-wrap{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1.4fr;gap:4rem;align-items:start}
@@ -165,7 +176,7 @@
 
 <nav>
   <a class="nav-logo" href="#top">
-    <img src="logo.png" alt="SW ImmoService Logo">
+    <img src="/logo.svg" width="872" height="471" alt="SW ImmoService Logo">
   </a>
   <ul class="nav-links">
     <li><a href="#leistungen">Leistungen</a></li>
@@ -177,11 +188,11 @@
 <section class="hero" id="top">
   <div class="hero-inner">
     <div>
-      <div class="hero-badge">📍 Mahlberg &amp; Pfullendorf · Ortenau · Schwarzwald · Bodensee</div>
+      <div class="hero-badge">Mahlberg &amp; Pfullendorf · Ortenau · Schwarzwald · Bodensee</div>
       <h1>Wir schaffen.<br><span class="gold">Was zählt.</span><br><span class="out">Für Sie.</span></h1>
       <p class="hero-sub">Entrümpelung, Haushaltsauflösungen, Umzüge und Transporte – professionell, zuverlässig und fair. Von der ersten Anfrage bis zur sauberen Übergabe.</p>
       <div class="hero-btns">
-        <a class="btn-gold" href="#kontakt">✉ Kostenlos anfragen</a>
+        <a class="btn-gold" href="#kontakt"><svg class="sy-klein" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5h18v13H3zM3.5 6.5 12 13l8.5-6.5"/></svg>Kostenlos anfragen</a>
         <a class="btn-ghost" href="#leistungen">Leistungen ansehen</a>
       </div>
     </div>
@@ -200,7 +211,7 @@
     <h2>Unsere Leistungen</h2>
     <div class="tu-grid">
       <div class="tu-card" id="entruempelung">
-        <div class="tu-icon">🏚️</div>
+        <div class="tu-icon"><svg viewBox="0 0 64 64" aria-hidden="true"><path class="sy-a" d="M13.5 29 20 8.5l7 2.2L21.2 29zM33 29V15.5h14.5V29z"/><path class="sy-l" d="M13.5 29 20 8.5l7 2.2L21.2 29M33 29V15.5h14.5V29M40.2 15.5v5M4.5 29h55v23.5h-55zM15.5 35.5V46M26.5 35.5V46M37.5 35.5V46M48.5 35.5V46M12 57h6M46 57h6"/></svg></div>
         <div>
           <h3>Entrümpelungen</h3>
           <p>Keller, Dachboden, Garage, Scheune oder ganzes Haus – wir räumen alles leer, trennen Wertstoffe sorgfältig und entsorgen fachgerecht. Schnell, gründlich, diskret.</p>
@@ -208,7 +219,7 @@
         </div>
       </div>
       <div class="tu-card" id="haushaltsaufloesung" style="background:var(--plate);">
-        <div class="tu-icon">🏠</div>
+        <div class="tu-icon"><svg viewBox="0 0 64 64" aria-hidden="true"><path class="sy-l" d="M5.5 30.5 32 8.5l26.5 22M45 18V9.5h6.5v14.3M12 26v29.5h40V26"/><path class="sy-a" d="M23 34.5h18a3 3 0 0 1 3 3V41a3.6 3.6 0 0 0-3.5 3.6v1.6h-17v-1.6A3.6 3.6 0 0 0 20 41v-3.5a3 3 0 0 1 3-3z"/><path class="sy-l" d="M20 41v-3.5a3 3 0 0 1 3-3h18a3 3 0 0 1 3 3V41M23.5 46.2v-1.7a3.4 3.4 0 1 0-4.7 3.1v3.9h26.4v-3.9a3.4 3.4 0 1 0-4.7-3.1v1.7z"/></svg></div>
         <div>
           <h3 style="word-break:break-word;hyphens:auto;">Haushalts&shy;auflösungen</h3>
           <p>Komplette Wohnungsauflösung inkl. Möbel, Elektrogeräten und persönlichen Gegenständen. Einfühlsam, professionell. Wertanrechnung möglich, auf Wunsch besenrein.</p>
@@ -216,7 +227,7 @@
         </div>
       </div>
       <div class="tu-card" id="transporte">
-        <div class="tu-icon">🚚</div>
+        <div class="tu-icon"><svg viewBox="0 0 64 64" aria-hidden="true"><path class="sy-a" d="M10 20.5h19.5V35H10zM41 19.5h2.3l6.2 9.5H41z"/><path class="sy-l" d="M12.5 48H7a2.5 2.5 0 0 1-2.5-2.5v-28A3.5 3.5 0 0 1 8 14h33.5a5 5 0 0 1 4.2 2.2l7.5 11.3 4.3 2.1a4.5 4.5 0 0 1 2.5 4v11.9a2.5 2.5 0 0 1-2.5 2.5H54M24 48h18.4M35.5 14v34M55 38h5"/><circle class="sy-l" cx="18.2" cy="48.5" r="5.7"/><circle class="sy-l" cx="48.2" cy="48.5" r="5.7"/></svg></div>
         <div>
           <h3>Transporte – <span>Regional &amp; überregional</span></h3>
           <p>Einzelne Möbelstücke, Sperrgut, Baustoffe oder ganze Ladungen – wir transportieren was andere stehen lassen. Kurzfristig buchbar, mit eigenem 3,5t-Fahrzeug.</p>
@@ -224,7 +235,7 @@
         </div>
       </div>
       <div class="tu-card" id="umzuege" style="background:var(--plate);">
-        <div class="tu-icon">📦</div>
+        <div class="tu-icon"><svg viewBox="0 0 64 64" aria-hidden="true"><path class="sy-a" d="M12 29.5h27v19H12z"/><path class="sy-l" d="M12 29.5h27v19H12zM22 29.5v6h7v-6M17.5 12.5H39v17H17.5zM25.2 12.5V18h6v-5.5M7.5 53.5H41M46.5 48V12.5a4 4 0 0 1 4-4h6"/><circle class="sy-l" cx="46.5" cy="53.5" r="5.5"/></svg></div>
         <div>
           <h3>Umzüge – <span>auch Bundesweit</span></h3>
           <p>Privatumzüge, Firmenumzüge, Fernumzüge quer durch Deutschland – wir planen und führen durch. Kein Umzug ist zu weit. Auf Wunsch inkl. Ab- und Aufbau von Möbeln.</p>
@@ -282,10 +293,11 @@
         <div><label for="ort">Ort des Objekts</label><input type="text" id="ort" name="Ort" placeholder="z.B. Mahlberg, Lahr, Pfullendorf ..."></div>
         <div><label for="nachricht">Kurze Beschreibung</label><textarea id="nachricht" name="Nachricht" placeholder="z.B. Keller ca. 30m², Dachboden mit Möbeln ..."></textarea></div>
         <div style="background:var(--plate);border-left:3px solid var(--gold);padding:.8rem 1rem;border-radius:2px;">
-          <p style="font-size:.85rem;color:var(--mist);">📎 <strong style="color:var(--chalk);">Fotos vom Objekt?</strong> Schicken Sie diese per E-Mail an <a href="mailto:info@sw-immoservice.de" style="color:var(--gold);">info@sw-immoservice.de</a> oder per <a href="https://wa.me/4978224229061" target="_blank" style="color:var(--gold);">WhatsApp</a> – wir antworten schnellstmöglich.</p>
+          <p style="font-size:.85rem;color:var(--mist);"><svg class="sy-klein" viewBox="0 0 24 24" aria-hidden="true"><path d="m20 11.5-8.3 8.3a5.2 5.2 0 0 1-7.4-7.4l8.6-8.6a3.5 3.5 0 0 1 5 5l-8.6 8.5a1.8 1.8 0 0 1-2.5-2.5l7.9-7.9"/></svg><strong style="color:var(--chalk);">Fotos vom Objekt?</strong> Schicken Sie diese per E-Mail an <a href="mailto:info@sw-immoservice.de" style="color:var(--gold);">info@sw-immoservice.de</a> oder per <a href="https://wa.me/4978224229061" target="_blank" style="color:var(--gold);">WhatsApp</a> – wir antworten schnellstmöglich.</p>
         </div>
         <button type="submit" class="form-submit">Anfrage senden →</button>
         <p style="font-size:.74rem;color:var(--mist);">Kostenlose Erstberatung · Keine Verbindlichkeit · Schnelle Rückmeldung</p>
+        <p style="font-size:.74rem;color:var(--mist);">Ihre Angaben nutzen wir nur für Ihre Anfrage. Mehr dazu in der <a href="/datenschutz/" style="color:var(--gold);">Datenschutzerklärung</a>.</p>
       </form>
   </div>
 </section>
@@ -293,7 +305,7 @@
 <footer>
   <div class="footer-inner">
     <div class="footer-brand">
-      <img src="logo.png" alt="SW ImmoService">
+      <img src="/logo.svg" alt="SW ImmoService">
       <p>SW ImmoService GbR – Ihr Partner für Entrümpelung, Haushaltsauflösungen, Umzüge und Transporte in Süddeutschland.</p>
     </div>
     <div class="footer-col">
@@ -312,7 +324,7 @@
       <ul>
         <li><a href="#kontakt">Kontakt</a></li>
         <li><a href="#impressum">Impressum</a></li>
-        <li><a href="#" onclick="openDatenschutz(); return false;">Datenschutz</a></li>
+        <li><a href="/datenschutz/">Datenschutz</a></li>
       </ul>
     </div>
   </div>
@@ -326,34 +338,7 @@
       <strong style="color:var(--chalk);">Verbraucherstreitbeilegung</strong><br>
       Wir nehmen nicht an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teil und sind dazu auch nicht verpflichtet.
     </div>
-    <div id="datenschutz-inhalt" style="display:none; position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(13,17,23,0.97); z-index:999; overflow-y:auto; padding:3rem 2rem;">
-<div style="max-width:800px; margin:0 auto; color:#a8b8cc; font-size:.85rem; line-height:1.8;">
-<button onclick="closeDatenschutz()" style="float:right; background:#c9a227; border:none; color:#111; padding:.5rem 1rem; cursor:pointer; font-weight:700; margin-bottom:1rem;">✕ Schließen</button>
-<h1 style="color:#fff; font-family:'Barlow Condensed',sans-serif; font-size:2rem; margin-bottom:1.5rem;">Datenschutzerklärung</h1>
-<h2 style="color:#c9a227; font-family:'Barlow Condensed',sans-serif; margin:1.5rem 0 .5rem;">Verantwortlicher</h2>
-<p>SW ImmoService GbR<br>Hauptstraße 19a<br>77972 Mahlberg<br>E-Mail: <a href="mailto:info@sw-immoservice.de" style="color:#c9a227;">info@sw-immoservice.de</a><br>Vertreten durch: Steven Schuh &amp; Nils Wörner</p>
-<h2 style="color:#c9a227; font-family:'Barlow Condensed',sans-serif; margin:1.5rem 0 .5rem;">Welche Daten wir erheben</h2>
-<p>Bei der Nutzung unserer Website werden folgende Daten verarbeitet:</p>
-<ul style="margin:.5rem 0 .5rem 1.5rem;">
-<li>IP-Adresse und technische Zugriffsdaten (durch den Webhoster Netlify)</li>
-<li>Daten die Sie uns über das Kontaktformular mitteilen (Name, E-Mail, Beschreibung)</li>
-</ul>
-<h2 style="color:#c9a227; font-family:'Barlow Condensed',sans-serif; margin:1.5rem 0 .5rem;">Kontaktformular</h2>
-<p>Wenn Sie uns über das Kontaktformular oder per E-Mail kontaktieren, verarbeiten wir die von Ihnen angegebenen Daten (Name, E-Mail-Adresse, Nachricht) ausschließlich zur Bearbeitung Ihrer Anfrage. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO.</p>
-<h2 style="color:#c9a227; font-family:'Barlow Condensed',sans-serif; margin:1.5rem 0 .5rem;">Webhosting</h2>
-<p>Unsere Website wird bei Netlify Inc., 512 2nd Street, Suite 200, San Francisco, CA 94107, USA gehostet. Beim Abruf der Website werden automatisch Serverlogfiles gespeichert (IP-Adresse, Browsertyp, Datum/Uhrzeit). Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO.</p>
-<h2 style="color:#c9a227; font-family:'Barlow Condensed',sans-serif; margin:1.5rem 0 .5rem;">Social Media</h2>
-<p>Wir unterhalten Profile bei Instagram und Facebook (Meta Platforms Ireland Limited). Bei Besuch dieser Profile können Daten außerhalb der EU verarbeitet werden. Weitere Informationen: <a href="https://privacycenter.instagram.com/policy/" target="_blank" style="color:#c9a227;">Instagram Datenschutz</a> / <a href="https://www.facebook.com/privacy/policy/" target="_blank" style="color:#c9a227;">Facebook Datenschutz</a>.</p>
-<h2 style="color:#c9a227; font-family:'Barlow Condensed',sans-serif; margin:1.5rem 0 .5rem;">Ihre Rechte</h2>
-<p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung Ihrer Daten sowie das Recht auf Datenübertragbarkeit. Wenden Sie sich dazu an: <a href="mailto:info@sw-immoservice.de" style="color:#c9a227;">info@sw-immoservice.de</a></p>
-<h2 style="color:#c9a227; font-family:'Barlow Condensed',sans-serif; margin:1.5rem 0 .5rem;">Cookies</h2>
-<p>Unsere Website verwendet keine Tracking-Cookies. Es werden ausschließlich technisch notwendige Cookies eingesetzt.</p>
-<h2 style="color:#c9a227; font-family:'Barlow Condensed',sans-serif; margin:1.5rem 0 .5rem;">Verbraucherstreitbeilegung</h2>
-<p>Wir nehmen nicht an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teil.</p>
-<p style="margin-top:2rem; font-size:.75rem; color:#666;">Stand: 15. April 2026</p>
-</div>
-</div>
-    <div style="font-size:.73rem;color:var(--mist);">© 2026 SW ImmoService GbR · <a href="#" onclick="openDatenschutz(); return false;" style="color:var(--mist);">Datenschutz</a></div>
+    <div style="font-size:.73rem;color:var(--mist);">© 2026 SW ImmoService GbR · <a href="/datenschutz/" style="color:var(--mist);">Datenschutz</a></div>
   </div>
 </footer>
 
@@ -370,23 +355,6 @@
       form.scrollIntoView({behavior:'smooth', block:'center'});
     }
   }
-</script>
-
-<script>
-  function openDatenschutz() {
-    document.getElementById('datenschutz-inhalt').style.display = 'block';
-    document.body.style.overflow = 'hidden';
-  }
-  function closeDatenschutz() {
-    document.getElementById('datenschutz-inhalt').style.display = 'none';
-    document.body.style.overflow = '';
-  }
-  document.getElementById('datenschutz-inhalt').addEventListener('click', function(e) {
-    if (e.target === this) closeDatenschutz();
-  });
-  document.addEventListener('keydown', function(e) {
-    if (e.key === 'Escape') closeDatenschutz();
-  });
 </script>
 </body>
 </html>
