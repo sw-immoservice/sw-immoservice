@@ -2,20 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://sw-immoservice.de/</loc>
-    <lastmod>2026-06-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
-    <loc>https://sw-immoservice.de/entruempelung-ortenaukreis</loc>
-    <lastmod>2026-06-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://sw-immoservice.de/entruempelung-ortenaukreis/</loc>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
-    <loc>https://sw-immoservice.de/haushaltsaufloesung-lahr</loc>
-    <lastmod>2026-06-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://sw-immoservice.de/haushaltsaufloesung-lahr/</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://sw-immoservice.de/umzugsunternehmen-lahr/</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://sw-immoservice.de/entruempelung-umzug-pfullendorf/</loc>
+    <lastmod>2027-01-02</lastmod>
   </url>
 </urlset>
